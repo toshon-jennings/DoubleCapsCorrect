@@ -35,3 +35,9 @@ desktop.ini
 *.ots
 
 
+
+
+# Personal agent working docs — local to the maintainer, not part of the package
+HANDOFF.md
+SUMMARY.md
+HITL.md
